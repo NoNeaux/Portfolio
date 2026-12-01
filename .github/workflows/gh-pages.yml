@@ -23,6 +23,10 @@ jobs:
         with:
           hugo-version: 'latest'
           extended: 'true'
+          
+      # 2.5 Install Dart Sass (required by the Book theme)
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
 
       # 3️⃣ Build Hugo site
       - name: Build Hugo site
