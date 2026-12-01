@@ -78,11 +78,11 @@ weight: 1
 ### North Carolina State University
 *Aug 2018 - May 2020*
 
-Master's of Science in Technical Communication
+- Master's of Science in Technical Communication
 
 ### Purdue University
 *Aug 2013 - Dec 2017*
 
-Bachelor's of Arts in Professional Communication 
-Minor in Management
+- Bachelor's of Arts in Professional Communication 
+- Minor in Management
 
