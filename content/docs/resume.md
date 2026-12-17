@@ -12,9 +12,9 @@ weight: 1
 **Senior Technical Writer**
 *June 2026 - Present*
 
-- Authored and maintained end-user documentation for iManage's next-generations platform through its Early Access Program, general availability, and Public Preview releases
-- Partnered with product managers, developers, and support teams to document features before release by attending sprint reviews, demos, and hands on experience 
-- Built a team-wide tracking system for documentation gaps to prioritize work and restructure documentation
+- Author and maintain end-user documentation for iManage's next-generation platform across Early Access, General Availability, and Public Preview releases
+- Collaborate with product managers, developers, and support teams to document upcoming features through hands-on testing, sprint reviews, and product demonstrations
+- Developed a team-wide documentation gap tracking system to identify missing content, prioritize documentation work, and guide information architecture improvements
 
 ### Varonis Systems  
 
